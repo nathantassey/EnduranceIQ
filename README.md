@@ -6,9 +6,9 @@ An Excel-based endurance training and wellness analytics workbook designed to tu
 
 EnduranceIQ combines a session-level running log with a daily wellness journal and week-specific training goals. It was developed as an independent Excel analytics project, with emphasis on data quality, conditional aggregation, time-series analysis and usable visualizations.
 
-<img width="959" height="395" alt="dashboard" src="https://github.com/user-attachments/assets/5e15054d-473c-4372-8e0b-b9cfbd95e827" />
-<img width="916" height="395" alt="run_log" src="https://github.com/user-attachments/assets/c9e562ba-b1c7-43b4-8635-d0d1b4e51bb4" />
-<img width="959" height="397" alt="weekly_summary" src="https://github.com/user-attachments/assets/c1aff37d-7f46-4ec8-89d9-c223f80f72f2" />
+<img width="959" height="395" alt="dashboard" src="screenshots/dashboard.png" />
+<img width="916" height="395" alt="run_log" src="screenshots/run_log.png" />
+<img width="959" height="397" alt="weekly_summary" src="screenshots/weekly_summary.png" />
 
 ## Demo
 
@@ -51,7 +51,9 @@ Logged segments may include warmups and cooldowns, so segment count does not nec
 
 ## Documentation
 
-See `docs/validation.md` for expected totals and checks. Formula documentation can be expanded as the project matures.
+- [Technical formula notebook](EnduranceIQ_Formula_Notebook.md) — detailed explanations of the workbook formulas, design decisions, and development process.
+- [Formula reference](docs/formula_reference.md) — concise reference for the calculation logic.
+- [Validation report](docs/validation.md) — expected totals and independent calculation checks.
 
 ## Project status
 
